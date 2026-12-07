@@ -1,7 +1,7 @@
 # Multi-Object Color Tracker with Per-Track Kalman Filters
 
 Computer Vision course project (COSC 4373), Prince Mohammad University, Fall 2026.
-Authors: [your name(s)]
+Authors: Nuhaa Khan
 
 ## What this project does
 
