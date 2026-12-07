@@ -1,8 +1,5 @@
 # Multi-Object Color Tracker with Per-Track Kalman Filters
 
-Computer Vision course project (COSC 4373), Prince Mohammad University, Fall 2026.
-Authors: Nuhaa Khan
-
 ## What this project does
 
 This program tracks several colored balls (green, blue, magenta) in a video. Each ball gets its own Kalman filter with a constant-velocity model. The program draws a trail, a velocity arrow and a persistent ID for every ball. Detections are matched to the filters' predicted positions, so identities stay correct when two same-colored balls cross paths, and a ball keeps being predicted while it is hidden behind an obstacle.
