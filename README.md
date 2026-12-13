@@ -2,11 +2,6 @@
 
 Tracks several colored balls in a video, gives each one a stable ID, draws trails and velocity arrows, and keeps predicting a ball's position while it is hidden, using one Kalman filter per track.
 
-COSC 4373 Computer Vision, Prince Mohammad Bin Fahd University, Fall 2026
-Author: Nuhaa Khan (202300308)
-
-![Tracker output](report_images/tracker_output.png)
-
 ## Features
 
 - HSV color detection of multiple colored objects
