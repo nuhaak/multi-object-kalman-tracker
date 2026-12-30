@@ -10,11 +10,12 @@ Tracks several colored balls in a video, gives each one a stable ID, draws trail
 - One Kalman filter per track, which keeps predicting when the detector loses the object
 - Synthetic test videos with exact ground truth, and an accuracy script
 - Comparison of a CSRT tracker combined with the Kalman filter
+- Live webcam blue-cap tracker (`live_tracker.py`) with elapsed-time `dt`, velocity readout, and optional CSV logging
 
 ## Requirements
 
 - Python 3.9 or newer
-- opencv-contrib-python, numpy, matplotlib
+- `opencv-contrib-python`, `numpy`, `matplotlib`
 
 ```
 pip install opencv-contrib-python numpy matplotlib
@@ -51,10 +52,16 @@ pip install opencv-contrib-python numpy matplotlib
    ```
 4. Run the CSRT + Kalman comparison:
    ```
-   python3 [csrt_script_name].py
+   python3 <csrt_script_name>.py
+   ```
+5. Run the live webcam tracker (edit CAMERA_INDEX, SHOW_MASK, and SAVE_CSV at the top if needed):
+   ```
+   python3 live_tracker.py
    ```
 
-**Controls in the video window:** `q` quits, space pauses (press any key to resume), `c` clears the click marker. Clicking a pixel prints its HSV value in the terminal, which is how the color bounds were measured.
+**Controls:** 
+- Video tracker (multi_object_tracking.py): q quits, space pauses (press any key to resume), c clears the click marker. Clicking a pixel prints its HSV value in the terminal, which is how the color bounds were measured.
+- Live webcam (live_tracker.py): q quits, r resets the Kalman filter and trail, m toggles the Blue Mask window.
 
 ## How it works
 
